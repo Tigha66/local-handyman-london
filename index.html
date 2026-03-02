@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Local Handyman London Ltd | Ealing, London</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] }, colors: { blue: '#3b82f6', dark: '#1a1a1a' } } } }
+    </script>
+    <style>
+        body { font-family: 'Outfit', sans-serif; background: #0a0a0a; color: #f5f5f5; }
+        .blue-gradient { background: linear-gradient(135deg, #3b82f6, #60a5fa, #3b82f6); }
+        .blue-text { background: linear-gradient(135deg, #3b82f6, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-bg { background: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%), url('https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?w=1920') center/cover; }
+        .card-hover { transition: all 0.4s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(59,130,246,0.15); }
+    </style>
+</head>
+<body>
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 blue-gradient rounded-full flex items-center justify-center"><span class="text-white font-bold text-lg">🔧</span></div>
+                <span class="font-serif text-xl font-semibold">The Local <span class="blue-text">Handyman</span></span>
+            </a>
+            <a href="#contact" class="px-5 py-2.5 blue-gradient text-white rounded-full font-semibold">Get Quote</a>
+        </div>
+    </nav>
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+            <span class="inline-block px-4 py-2 rounded-full border border-blue/30 bg-blue/10 text-blue text-sm font-medium mb-6">🔧 Home Repairs in Ealing</span>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6">Your Trusted <span class="blue-text">Local Handyman</span></h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10">Professional home repairs, maintenance, and improvements. No job too small. Fair prices, quality work across London.</p>
+            <a href="#contact" class="px-8 py-4 blue-gradient text-white rounded-full font-bold text-lg inline-block">Get Free Quote</a>
+        </div>
+    </section>
+    <section id="services" class="py-24 bg-dark">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16"><h2 class="font-serif text-4xl font-bold">Our Services</h2></div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">🔨</div>
+                    <h3 class="font-bold text-xl mb-2">General Repairs</h3>
+                    <p class="text-gray-400">Furniture assembly, door repairs, and minor fixes</p>
+                </div>
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">🚿</div>
+                    <h3 class="font-bold text-xl mb-2">Plumbing</h3>
+                    <p class="text-gray-400">Leak repairs, tap replacements, and pipe work</p>
+                </div>
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">💡</div>
+                    <h3 class="font-bold text-xl mb-2">Electrical</h3>
+                    <p class="text-gray-400">Light fixtures, sockets, and wiring fixes</p>
+                </div>
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="font-bold text-xl mb-2">Painting</h3>
+                    <p class="text-gray-400">Interior and exterior painting services</p>
+                </div>
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">🪵</div>
+                    <h3 class="font-bold text-xl mb-2">Carpentry</h3>
+                    <p class="text-gray-400">Shelving, cabinets, and custom woodwork</p>
+                </div>
+                <div class="card-hover bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-4xl mb-4">🏠</div>
+                    <h3 class="font-bold text-xl mb-2">Home Maintenance</h3>
+                    <p class="text-gray-400">Full property maintenance packages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="why" class="py-24 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="blue-text font-medium">Why Choose Us</span>
+                    <h2 class="font-serif text-4xl font-bold mt-2 mb-6">Reliable Service,<br>Fair Prices</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4"><div class="w-8 h-8 blue-gradient rounded-full flex items-center justify-center text-white font-bold">✓</div><div><h4 class="font-bold">Fully Insured</h4><p class="text-gray-400 text-sm">Peace of mind with £5m liability cover</p></div></div>
+                        <div class="flex items-start gap-4"><div class="w-8 h-8 blue-gradient rounded-full flex items-center justify-center text-white font-bold">✓</div><div><h4 class="font-bold">Experienced</h4><p class="text-gray-400 text-sm">15+ years in the trade</p></div></div>
+                        <div class="flex items-start gap-4"><div class="w-8 h-8 blue-gradient rounded-full flex items-center justify-center text-white font-bold">✓</div><div><h4 class="font-bold">No Call-Out Fee</h4><p class="text-gray-400 text-sm">Free quotes, no obligation</p></div></div>
+                        <div class="flex items-start gap-4"><div class="w-8 h-8 blue-gradient rounded-full flex items-center justify-center text-white font-bold">✓</div><div><h4 class="font-bold">Same Day Service</h4><p class="text-gray-400 text-sm">Quick response across London</p></div></div>
+                    </div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-8">
+                    <h3 class="font-bold text-2xl mb-6 text-center">What Our Clients Say</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-white/5 rounded-xl"><p class="text-gray-300 text-sm">"Great service! Fixed everything quickly and cleanly. Highly recommend."</p><p class="text-blue text-sm mt-2">— Sarah M., Ealing</p></div>
+                        <div class="p-4 bg-white/5 rounded-xl"><p class="text-gray-300 text-sm">"Fair prices, reliable and professional. My go-to handyman now."</p><p class="text-blue text-sm mt-2">— James T., Acton</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-24 bg-dark">
+        <div class="max-w-2xl mx-auto px-6 text-center">
+            <h2 class="font-serif text-4xl font-bold mb-8">Get a Free Quote</h2>
+            <div class="bg-white/5 border border-white/10 rounded-3xl p-8">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div><p class="text-gray-400 text-sm mb-1">📍 Address</p><p class="font-semibold">Ealing, London</p></div>
+                    <div><p class="text-gray-400 text-sm mb-1">📞 Phone</p><p class="font-semibold"><a href="tel:07526810062">07526 810062</a></p></div>
+                </div>
+                <div class="mb-6"><p class="text-gray-400 text-sm mb-1">✉️ Email</p><p class="font-semibold"><a href="mailto:info@localhm.co.uk">info@localhm.co.uk</a></p></div>
+                <a href="tel:07526810062" class="px-8 py-4 blue-gradient text-white rounded-full font-bold text-lg inline-block">Call for Quote</a>
+            </div>
+        </div>
+    </section>
+    <footer class="py-8 border-t border-white/10 text-center text-gray-500 text-sm">
+        <p>© 2026 The Local Handyman London Ltd. All rights reserved.</p>
+    </footer>
+</body>
+</html>
